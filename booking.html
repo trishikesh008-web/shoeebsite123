@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoleSwift | Booking</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <header class="site-header">
+    <div class="top-row">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <span>SoleSwift</span>
+      </div>
+      <div class="actions">
+        <button class="ghost" data-link="cart.html">Cart</button>
+        <button class="primary" data-link="index.html#new">Shop</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="booking-card">
+      <h2>Confirm booking</h2>
+      <div class="offer" id="bookingSelection" style="margin-bottom: 12px;"></div>
+      <label>Size</label>
+      <select id="sizeSelect">
+        <option>6</option>
+        <option>7</option>
+        <option>8</option>
+        <option>9</option>
+        <option>10</option>
+        <option>11</option>
+      </select>
+      <label>Delivery</label>
+      <select id="deliverySelect">
+        <option>Standard (2-3 days)</option>
+        <option>Express (24 hours)</option>
+      </select>
+      <label>Quantity</label>
+      <input id="qtyInput" type="number" min="1" max="5" value="1">
+      <button class="primary full" id="bookBtn">Continue to billing</button>
+      <p class="muted" id="bookingStatus">Select your options to continue.</p>
+    </div>
+    <div class="grid" style="margin-top: 18px;">
+      <div class="offer">
+        <h3>Booking protection</h3>
+        <p class="muted">Free size exchange within 7 days if the shoe is unused.</p>
+        <button class="secondary" data-link="policy.html">View policy</button>
+      </div>
+      <div class="offer">
+        <h3>Delivery promise</h3>
+        <p class="muted">Express deliveries reach you within 24 hours in most cities.</p>
+        <button class="secondary" data-link="help.html">Delivery help</button>
+      </div>
+      <div class="offer">
+        <h3>Need help?</h3>
+        <p class="muted">Chat with support if you need size guidance.</p>
+        <button class="secondary" data-link="contact.html">Contact support</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>SoleSwift</h4>
+        <p>Book authentic shoes online with secure checkout.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

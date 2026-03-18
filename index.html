@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SoleSwift | Book Shoes Online</title>
+  <link rel="icon" href="data:image/png;base64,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">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;500;700;800&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="bg-layer"></div>
+  <header class="site-header">
+    <div class="top-row">
+      <div class="brand">
+        <span class="logo-dot"></span>
+        <span>SoleSwift</span>
+      </div>
+      <div class="search">
+        <input id="searchInput" type="text" placeholder="Search shoes, brands, sizes">
+        <button class="search-btn">Search</button>
+      </div>
+      <div class="actions">
+        <button class="ghost" data-link="cart.html">Cart</button>
+        <button class="primary" data-link="booking.html" data-book-now="true">Book Now</button>
+      </div>
+    </div>
+    <nav class="nav">
+      <a class="active" href="index.html#new">New Drops</a>
+      <a href="men.html">Men</a>
+      <a href="women.html">Women</a>
+      <a href="sports.html">Sports</a>
+      <a href="offers.html">Offers</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <p class="eyebrow">Release Week</p>
+      <h1>Book your next pair before it sells out.</h1>
+      <p class="sub">Guaranteed reservations, verified sizes, doorstep delivery in 48 hours.</p>
+      <div class="hero-actions">
+        <button class="primary" data-link="index.html#new">Explore drops</button>
+        <button class="secondary" data-link="booking.html">Check availability</button>
+      </div>
+      <div class="stats">
+        <div><span>240+</span><small>New styles</small></div>
+        <div><span>12k</span><small>Bookings today</small></div>
+        <div><span>4.9</span><small>Avg rating</small></div>
+      </div>
+    </div>
+    <div class="hero-card">
+      <h3>StreetLine Pro</h3>
+      <p>Sizes 7-11 available</p>
+      <strong>Rs 3,499</strong>
+      <button class="primary full" data-link="booking.html">Reserve size</button>
+    </div>
+  </section>
+
+  <section class="section" id="new">
+    <div class="section-head">
+      <h2>New drops</h2>
+      <div class="filters">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="running">Running</button>
+        <button class="chip" data-filter="training">Training</button>
+        <button class="chip" data-filter="basketball">Basketball</button>
+      </div>
+    </div>
+    <div class="grid" id="shoeGrid"></div>
+  </section>
+
+  <section class="section alt" id="men">
+    <div class="section-head">
+      <h2>Men's picks</h2>
+      <p class="muted">Performance shoes built for daily wear.</p>
+    </div>
+    <div class="grid" id="menGrid"></div>
+  </section>
+
+  <section class="section" id="women">
+    <div class="section-head">
+      <h2>Women's picks</h2>
+      <p class="muted">Style + comfort with premium cushioning.</p>
+    </div>
+    <div class="grid" id="womenGrid"></div>
+  </section>
+
+  <section class="section alt" id="sports">
+    <div class="section-head">
+      <h2>Sports essentials</h2>
+      <p class="muted">Run, train, and move with confidence.</p>
+    </div>
+    <div class="grid" id="sportsGrid"></div>
+  </section>
+
+  <section class="section" id="book">
+    <div class="booking">
+      <div>
+        <h2>Book your pair</h2>
+        <p>Choose size, delivery slot, and confirm booking.</p>
+      </div>
+      <div class="booking-card">
+        <label>Size</label>
+        <select id="sizeSelect">
+          <option>6</option>
+          <option>7</option>
+          <option>8</option>
+          <option>9</option>
+          <option>10</option>
+          <option>11</option>
+        </select>
+        <label>Delivery</label>
+        <select id="deliverySelect">
+          <option>Standard (2-3 days)</option>
+          <option>Express (24 hours)</option>
+        </select>
+        <label>Quantity</label>
+        <input id="qtyInput" type="number" min="1" max="5" value="1">
+        <button class="primary full" id="bookBtn">Confirm booking</button>
+        <p class="muted" id="bookingStatus">Select your options to see status.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="offers">
+    <div class="offer">
+      <h3>Member deal</h3>
+      <p>Get 15% off on first booking.</p>
+      <button class="secondary" data-link="offer.html">Unlock offer</button>
+    </div>
+    <div class="offer bright">
+      <h3>Free returns</h3>
+      <p>Return within 7 days, no questions asked.</p>
+      <button class="primary" data-link="policy.html">See policy</button>
+    </div>
+  </section>
+
+  <div class="modal" id="shoeModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="close" id="closeModal">Close</button>
+      <div class="modal-body">
+        <img id="modalImage" alt="Shoe preview">
+        <div>
+          <h3 id="modalName">Shoe</h3>
+          <p class="muted" id="modalMeta">Category</p>
+          <p id="modalPrice">Rs 0</p>
+          <div class="modal-grid">
+            <div>
+              <label>Sizes</label>
+              <p id="modalSizes">7, 8, 9, 10</p>
+            </div>
+            <div>
+              <label>Stock</label>
+              <p id="modalStock">12 pairs</p>
+            </div>
+            <div>
+              <label>Rating</label>
+              <p id="modalRating">4.7</p>
+            </div>
+          </div>
+          <p class="muted" id="modalDesc">Details</p>
+          <button class="primary full" data-link="#book">Book this shoe</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <h4>SoleSwift</h4>
+        <p>Book authentic shoes online with secure checkout.</p>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="index.html#new">New drops</a>
+        <a href="index.html#men">Men</a>
+        <a href="index.html#women">Women</a>
+      </div>
+      <div>
+        <h5>Support</h5>
+        <a href="help.html">Help center</a>
+        <a href="returns.html">Returns</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+    <p class="muted">(c) 2026 SoleSwift.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
